@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bounce Yulin: Parkour Infinito</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="gameContainer">
+
+        <div id="hud">
+            <div class="stat-box">
+                <span class="stat-title">
+                    SALTOS BEM SUCEDIDOS
+                </span>
+
+                <span class="stat-value text-neon-cyan" id="countJumps">
+                    0
+                </span>
+            </div>
+
+            <div class="stat-box">
+                <span class="stat-title">
+                    QUEDAS TOTAIS
+                </span>
+
+                <span class="stat-value text-neon-red" id="countFalls">
+                    0
+                </span>
+            </div>
+        </div>
+
+        <canvas id="gameCanvas" width="1920" height="1080"></canvas>
+
+        <div id="ui" class="visible">
+            <h1>PARKOUR I.A.</h1>
+
+            <h2>
+                Simulação de aprendizado e caos infinito.
+                <br>
+                Quem vai sobreviver?
+            </h2>
+
+            <button onclick="startGame()">
+                Começar Corrida
+            </button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

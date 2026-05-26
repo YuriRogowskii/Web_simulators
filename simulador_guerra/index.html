@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guerra das Cores</title>
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div id="gameContainer">
+        <div id="hud">
+            <div class="team-stat" id="stat-vermelho">
+                <span class="team-name">FOGO</span>
+                <span class="team-count" id="count-vermelho">0</span>
+            </div>
+
+            <div class="team-stat" id="stat-verde">
+                <span class="team-name">FOLHA</span>
+                <span class="team-count" id="count-verde">0</span>
+            </div>
+
+            <div class="team-stat" id="stat-azul">
+                <span class="team-name">ÁGUA</span>
+                <span class="team-count" id="count-azul">0</span>
+            </div>
+        </div>
+
+        <canvas id="gameCanvas" width="1080" height="1920"></canvas>
+
+        <div id="ui" class="visible">
+            <h1 id="mainTitle">GUERRA DAS CORES</h1>
+
+            <h2>Quem dominará a arena?</h2>
+
+            <div class="rules-box">
+                <div class="rule-item" style="color:#ff3333">V > Vd</div>
+                <div class="rule-item" style="color:#33ff66">Vd > Az</div>
+                <div class="rule-item" style="color:#3399ff">Az > V</div>
+            </div>
+
+            <button onclick="startGame()">Iniciar Batalha</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

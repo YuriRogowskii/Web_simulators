@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0, user-scalable=no"
+  />
+
+  <title>Simulador Espacial 3D</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Three.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+
+<body>
+  <div id="loading">INICIALIZANDO MOTOR DE DOBRA...</div>
+
+  <div id="ui-layer">
+    <div id="hud-top">
+      <div class="hud-panel">
+        <div class="title">I.A. de Navegação</div>
+
+        <div class="stats">
+          VELOCIDADE:
+          <span id="ui-speed" class="stat-value">0</span> m/s
+          <br />
+
+          IMPULSO:
+          <span id="ui-thrust" class="stat-value">0</span> %
+          <br />
+
+          AMORTECIMENTO INERCIAL:
+          <span
+            id="ui-damp"
+            class="stat-value"
+            style="color: #ffcc00"
+          >
+            LIGADO
+          </span>
+        </div>
+      </div>
+
+      <div class="hud-panel hud-right">
+        <div class="stats">
+          COORDENADAS
+          <br />
+
+          X:
+          <span id="ui-x" class="stat-value">0</span>
+          <br />
+
+          Y:
+          <span id="ui-y" class="stat-value">0</span>
+          <br />
+
+          Z:
+          <span id="ui-z" class="stat-value">0</span>
+        </div>
+      </div>
+    </div>
+
+    <div id="hud-bottom">
+      <div class="hud-panel">
+        <div class="title">Controles de Voo (6DOF)</div>
+
+        <div class="controls-list">
+          <span class="key">ESPAÇO</span>
+          Acelerar (Impulso Principal)
+          <br />
+
+          <span class="key">SHIFT</span>
+          Freio / Ré
+          <br />
+
+          <span class="key">W</span> /
+          <span class="key">S</span>
+          Pitch (Mergulhar/Subir)
+          <br />
+
+          <span class="key">A</span> /
+          <span class="key">D</span>
+          Roll (Girar Eixo Z)
+          <br />
+
+          <span class="key">Q</span> /
+          <span class="key">E</span>
+          Yaw (Virar Esq/Dir)
+          <br />
+
+          <span class="key">Z</span>
+          Alternar Amortecimento Inercial
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="crosshair"></div>
+
+  <div id="canvas-container"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
